@@ -1,7 +1,7 @@
 {
   "$schema": "https://json.swell.store/setting.json",
   "label": "Brevo",
-  "description": "Sync customers to Brevo contacts and send cart and order events for email and SMS marketing automation. Create an API key in Brevo → Settings → SMTP & API → API Keys.",
+  "description": "Sync customers to Brevo contacts and send cart and order events for email and SMS marketing automation.",
   "actions": [
     {
       "id": "test_connection",
@@ -19,7 +19,7 @@
       "conditions": { "sync_contacts": { "$ne": false } },
       "modal": {
         "title": "Import existing customers",
-        "description": "Creates or updates a Brevo contact for every customer account, using the current settings. Customers who opted in to email are added to the email list. The import runs in the background; large stores can take several minutes.",
+        "description": "Customers who opted in to email are added to the email list. Runs in the background; large stores can take several minutes.",
         "submit_label": "Start import",
         "fields": [
           {
@@ -46,35 +46,31 @@
       "label": "Enabled",
       "type": "boolean",
       "ui": "toggle",
-      "default": true,
-      "description": "Turns off all syncing without uninstalling the app"
+      "default": true
     },
     {
       "type": "field_group",
       "label": "Contacts",
-      "description": "Customer accounts are created or updated as Brevo contacts when they are created or changed in Swell.",
       "fields": [
         {
           "id": "sync_contacts",
           "label": "Sync customer accounts",
           "type": "boolean",
           "ui": "toggle",
-          "default": true,
-          "description": "Create and update a Brevo contact for each customer account"
+          "default": true
         },
         {
           "id": "list_id",
           "label": "Email list ID",
           "type": "short_text",
-          "description": "Numeric ID of the Brevo list for customers who opt in to email marketing (Contacts → Lists → #ID). Leave empty to sync contacts without adding them to a list."
+          "description": "Brevo list for customers who opt in to email (Contacts → Lists → #ID). Leave empty to sync contacts without adding them to a list."
         },
         {
           "id": "remove_on_optout",
           "label": "Remove from list on opt-out",
           "type": "boolean",
           "ui": "toggle",
-          "default": true,
-          "description": "Remove the contact from the email list when the customer turns off email marketing"
+          "default": true
         },
         {
           "id": "sync_sms",
@@ -82,7 +78,7 @@
           "type": "boolean",
           "ui": "toggle",
           "default": false,
-          "description": "Set the contact's SMS attribute when the customer opts in to SMS marketing and has a valid phone number"
+          "description": "Sets the contact's SMS attribute when the phone number is valid"
         },
         {
           "type": "field_row",
@@ -92,16 +88,14 @@
               "label": "First name attribute",
               "type": "short_text",
               "default": "FIRSTNAME",
-              "admin_span": 2,
-              "description": "Brevo contact attribute for the first name"
+              "admin_span": 2
             },
             {
               "id": "lastname_attribute",
               "label": "Last name attribute",
               "type": "short_text",
               "default": "LASTNAME",
-              "admin_span": 2,
-              "description": "Brevo contact attribute for the last name"
+              "admin_span": 2
             }
           ]
         }
@@ -110,7 +104,6 @@
     {
       "type": "field_group",
       "label": "Events",
-      "description": "Events are sent to Brevo with the customer's email and can trigger automations.",
       "fields": [
         {
           "id": "event_checkout_started",
@@ -118,7 +111,7 @@
           "type": "boolean",
           "ui": "toggle",
           "default": true,
-          "description": "Sent to Brevo as checkout_started when a cart is created"
+          "description": "Sent as checkout_started when a cart is created"
         },
         {
           "id": "event_cart_abandoned",
@@ -126,7 +119,7 @@
           "type": "boolean",
           "ui": "toggle",
           "default": true,
-          "description": "Sent to Brevo as cart_abandoned when a cart is abandoned"
+          "description": "Sent as cart_abandoned"
         },
         {
           "id": "event_order_submitted",
@@ -134,7 +127,7 @@
           "type": "boolean",
           "ui": "toggle",
           "default": true,
-          "description": "Sent to Brevo as order_submitted when an order is placed"
+          "description": "Sent as order_submitted"
         },
         {
           "id": "event_order_fulfilled",
@@ -142,7 +135,7 @@
           "type": "boolean",
           "ui": "toggle",
           "default": true,
-          "description": "Sent to Brevo as order_fulfilled when an order is delivered"
+          "description": "Sent as order_fulfilled"
         },
         {
           "id": "event_order_canceled",
@@ -150,7 +143,7 @@
           "type": "boolean",
           "ui": "toggle",
           "default": true,
-          "description": "Sent to Brevo as order_canceled when an order is canceled"
+          "description": "Sent as order_canceled"
         }
       ]
     },
@@ -164,7 +157,7 @@
           "type": "boolean",
           "ui": "toggle",
           "default": false,
-          "description": "Send orders to Brevo eCommerce for revenue reporting and segmentation. Activate eCommerce in Brevo first (Brevo → eCommerce)."
+          "description": "Activate eCommerce in Brevo first (Brevo → eCommerce)"
         }
       ]
     }
