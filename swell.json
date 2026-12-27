@@ -13,28 +13,28 @@
 	],
 	"images": [
 		{
-			"id": "settings",
-			"title": "Connected in a few minutes",
-			"description": "Paste your Brevo API key, save the settings, and you're syncing.",
-			"image_src": "assets/screenshots/1-settings.png"
+			"id": "cover",
+			"title": "Brevo for Swell",
+			"description": "Your customers as Brevo contacts, and cart and order events that start your emails and texts.",
+			"image_src": "assets/screenshots/1-cover.png"
 		},
 		{
-			"id": "contacts",
-			"title": "Contacts that stay in sync",
-			"description": "Customers become Brevo contacts, and email opt-ins join your list.",
-			"image_src": "assets/screenshots/2-contacts.png"
+			"id": "how-it-works",
+			"title": "Shoppers act, Brevo follows up",
+			"description": "Customers' sign-ups, opt-ins, abandoned carts and orders reach Brevo as they happen, ready for your automations.",
+			"image_src": "assets/screenshots/2-how-it-works.png"
 		},
 		{
-			"id": "import-customers",
-			"title": "Bring in every customer",
-			"description": "Import existing customer accounts as Brevo contacts from the Actions menu.",
-			"image_src": "assets/screenshots/3-import-customers.png"
+			"id": "contact-and-cart",
+			"title": "Everything a cart reminder needs",
+			"description": "The customer's name, email and, if you sync it, SMS number. Their cart with every item, its picture and a link back to checkout.",
+			"image_src": "assets/screenshots/3-contact-and-cart.png"
 		},
 		{
-			"id": "workflows",
-			"title": "Every import, on record",
-			"description": "Each run shows its status, who started it and how long it took.",
-			"image_src": "assets/screenshots/4-workflows.png"
+			"id": "import-and-events",
+			"title": "Bring in customers, pick your events",
+			"description": "Import the customers you already have as Brevo contacts, and turn each cart and order event on or off.",
+			"image_src": "assets/screenshots/4-import-and-events.png"
 		}
 	]
 }
